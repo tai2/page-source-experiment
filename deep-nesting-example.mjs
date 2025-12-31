@@ -21,6 +21,7 @@ const main = async () => {
       "appium:deviceName": "iPhone 16 Pro",
       "appium:app": "./deep-nesting-example.zip",
       "appium:newCommandTimeout": 60 * 20,
+      "appium:settings[snapshotMaxDepth]": 50, // snapshotMaxDepth affects the result
     },
   });
 
